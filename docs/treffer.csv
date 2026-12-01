@@ -1,1 +1,2 @@
-
+ticker,name,sector,price,support,rec,target,upside,earnings,aaqs,fair_value,pe,signal_weeks,provisional,below_tema200,tema200,grenzfall,expiry,dte,strike,premium,delta,yield_pa,em,iv,oi,est,bid,ask,abstand_em,score
+BX,Blackstone Inc.,Financial Services,121.70999908447266,117.54796490968059,2.04,139.04349,0.1424163260694551,2027-01-15,9.0,,27.106905,1,True,True,136.7577578294929,False,2026-12-11,10,111.0,0.63,0.122,0.20716216216216216,8.324154643060291,0.4132,170,False,0.52,0.74,1.2866170252376803,0.7355736348667331
