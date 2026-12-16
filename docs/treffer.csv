@@ -1,5 +1,2 @@
 ticker,name,sector,price,support,rec,target,upside,earnings,aaqs,fair_value,pe,signal_weeks,provisional,below_tema200,tema200,grenzfall,expiry,dte,strike,premium,delta,yield_pa,em,iv,oi,est,bid,ask,abstand_em,score
-AVGO,Broadcom Inc.,Technology,,278.0,1.28,502.06512,,2027-03-03,7.0,,37.588615,1,True,True,398.8808437684021,False,2026-12-24,8,210.0,,0.001,,,2.7929,145,True,0.01,0.04,,
-CVNA,Carvana Co.,Consumer Cyclical,,55.915000915527344,1.96,82.0,,2027-01-21,6.0,,35.845066,2,False,False,77.72474514306552,False,2026-12-24,8,60.0,,0.012,,,2.5603,175,True,0.07,0.26,,
-CSCO,"Cisco Systems, Inc.",Technology,,89.98999786376953,1.82143,129.04167,,2027-02-05,6.0,,31.5,1,True,False,104.52748475478207,False,2026-12-31,15,105.0,,0.099,,,1.4779,140,True,0.31,0.93,,
-HWM,Howmet Aerospace Inc.,Industrials,,183.39212256954093,1.27273,296.7619,,2027-01-22,8.0,,45.3025,1,True,True,264.33597908868103,False,2026-12-31,15,185.0,,0.001,,,1.0968,301,True,0.85,1.55,,
+AVGO,Broadcom Inc.,Technology,360.67999267578125,349.4237172747059,1.28,502.06512,0.3919960358081498,2027-03-03,7.0,,38.534187,1,True,True,399.25811576999763,False,2026-12-24,8,315.0,1.55,0.089,0.22450396825396826,36.31561374738881,0.6801,307,True,0.96,1.55,1.25786095737032,0.7564311277325322
